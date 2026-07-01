@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Language Translator Pro</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- Animated Background -->
+<!-- ========================= -->
+
+<div class="background">
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+<div class="blob blob4"></div>
+
+<div class="particles">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- Theme Button -->
+<!-- ========================= -->
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+<!-- ========================= -->
+<!-- Main Container -->
+<!-- ========================= -->
+
+<div class="container">
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+
+<div class="logoCircle">
+
+<i class="fa-solid fa-robot"></i>
+
+</div>
+
+<div>
+
+<h1>
+
+AI Translator Pro
+
+</h1>
+
+<p>
+
+Powered by Artificial Intelligence
+
+</p>
+
+</div>
+
+</div>
+
+<div class="headerButtons">
+
+<button id="historyBtn">
+
+<i class="fa-solid fa-clock-rotate-left"></i>
+
+</button>
+
+<button id="favoriteBtn">
+
+<i class="fa-solid fa-star"></i>
+
+</button>
+
+</div>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero" data-aos="fade-up">
+
+<h2>
+
+Translate Instantly into 50+ Languages
+
+</h2>
+
+<p>
+
+Fast • Smart • Accurate • Voice Enabled
+
+</p>
+
+</section>
+
+<!-- Input Card -->
+
+<div class="card" data-aos="zoom-in">
+
+<div class="cardHeader">
+
+<h3>
+
+<i class="fa-solid fa-keyboard"></i>
+
+Enter Your Text
+
+</h3>
+
+<button id="micBtn">
+
+<i class="fa-solid fa-microphone"></i>
+
+Speak
+
+</button>
+
+</div>
+
+<textarea
+
+id="inputText"
+
+placeholder="Type or speak something here..."
+
+></textarea>
+
+<div class="counter">
+
+<div>
+
+Characters :
+
+<span id="charCount">
+
+0
+
+</span>
+
+</div>
+
+<div>
+
+Words :
+
+<span id="wordCount">
+
+0
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Language Selection -->
+
+<div class="languageCard" data-aos="fade-up">
+
+<div class="language">
+
+<label>
+
+From
+
+</label>
+
+<select id="sourceLang">
+
+<option value="en">🇬🇧 English</option>
+<option value="hi">🇮🇳 Hindi</option>
+<option value="bn">🇮🇳 Bengali</option>
+<option value="ta">🇮🇳 Tamil</option>
+<option value="te">🇮🇳 Telugu</option>
+<option value="ml">🇮🇳 Malayalam</option>
+<option value="mr">🇮🇳 Marathi</option>
+<option value="gu">🇮🇳 Gujarati</option>
+<option value="pa">🇮🇳 Punjabi</option>
+<option value="ur">🇵🇰 Urdu</option>
+
+<option value="fr">🇫🇷 French</option>
+<option value="de">🇩🇪 German</option>
+<option value="es">🇪🇸 Spanish</option>
+<option value="it">🇮🇹 Italian</option>
+<option value="pt">🇵🇹 Portuguese</option>
+<option value="nl">🇳🇱 Dutch</option>
+<option value="sv">🇸🇪 Swedish</option>
+<option value="no">🇳🇴 Norwegian</option>
+<option value="da">🇩🇰 Danish</option>
+<option value="fi">🇫🇮 Finnish</option>
+
+<option value="pl">🇵🇱 Polish</option>
+<option value="cs">🇨🇿 Czech</option>
+<option value="sk">🇸🇰 Slovak</option>
+<option value="hu">🇭🇺 Hungarian</option>
+<option value="ro">🇷🇴 Romanian</option>
+<option value="bg">🇧🇬 Bulgarian</option>
+<option value="el">🇬🇷 Greek</option>
+<option value="tr">🇹🇷 Turkish</option>
+
+<option value="ru">🇷🇺 Russian</option>
+<option value="uk">🇺🇦 Ukrainian</option>
+
+<option value="ar">🇸🇦 Arabic</option>
+<option value="he">🇮🇱 Hebrew</option>
+<option value="fa">🇮🇷 Persian</option>
+
+<option value="zh-CN">🇨🇳 Chinese</option>
+<option value="ja">🇯🇵 Japanese</option>
+<option value="ko">🇰🇷 Korean</option>
+<option value="th">🇹🇭 Thai</option>
+<option value="vi">🇻🇳 Vietnamese</option>
+<option value="id">🇮🇩 Indonesian</option>
+<option value="ms">🇲🇾 Malay</option>
+<option value="tl">🇵🇭 Filipino</option>
+
+<option value="sw">🇰🇪 Swahili</option>
+<option value="af">🇿🇦 Afrikaans</option>
+<option value="sq">🇦🇱 Albanian</option>
+<option value="hy">🇦🇲 Armenian</option>
+<option value="az">🇦🇿 Azerbaijani</option>
+<option value="be">🇧🇾 Belarusian</option>
+<option value="hr">🇭🇷 Croatian</option>
+<option value="et">🇪🇪 Estonian</option>
+<option value="is">🇮🇸 Icelandic</option>
+<option value="lv">🇱🇻 Latvian</option>
+<option value="lt">🇱🇹 Lithuanian</option>
+<option value="sl">🇸🇮 Slovenian</option>
+
+</select>
+
+</div>
+
+<button id="swapBtn">
+
+<i class="fa-solid fa-right-left"></i>
+
+</button>
+
+<div class="language">
+
+<label>
+
+To
+
+</label>
+
+<select id="targetLang">
+
+<option value="hi">🇮🇳 Hindi</option>
+<option value="en">🇬🇧 English</option>
+<option value="bn">🇮🇳 Bengali</option>
+<option value="ta">🇮🇳 Tamil</option>
+<option value="te">🇮🇳 Telugu</option>
+<option value="ml">🇮🇳 Malayalam</option>
+<option value="mr">🇮🇳 Marathi</option>
+<option value="gu">🇮🇳 Gujarati</option>
+<option value="pa">🇮🇳 Punjabi</option>
+<option value="ur">🇵🇰 Urdu</option>
+
+<option value="fr">🇫🇷 French</option>
+<option value="de">🇩🇪 German</option>
+<option value="es">🇪🇸 Spanish</option>
+<option value="it">🇮🇹 Italian</option>
+<option value="pt">🇵🇹 Portuguese</option>
+<option value="nl">🇳🇱 Dutch</option>
+<option value="sv">🇸🇪 Swedish</option>
+<option value="no">🇳🇴 Norwegian</option>
+<option value="da">🇩🇰 Danish</option>
+<option value="fi">🇫🇮 Finnish</option>
+
+<option value="pl">🇵🇱 Polish</option>
+<option value="cs">🇨🇿 Czech</option>
+<option value="sk">🇸🇰 Slovak</option>
+<option value="hu">🇭🇺 Hungarian</option>
+<option value="ro">🇷🇴 Romanian</option>
+<option value="bg">🇧🇬 Bulgarian</option>
+<option value="el">🇬🇷 Greek</option>
+<option value="tr">🇹🇷 Turkish</option>
+
+<option value="ru">🇷🇺 Russian</option>
+<option value="uk">🇺🇦 Ukrainian</option>
+
+<option value="ar">🇸🇦 Arabic</option>
+<option value="he">🇮🇱 Hebrew</option>
+<option value="fa">🇮🇷 Persian</option>
+
+<option value="zh-CN">🇨🇳 Chinese</option>
+<option value="ja">🇯🇵 Japanese</option>
+<option value="ko">🇰🇷 Korean</option>
+<option value="th">🇹🇭 Thai</option>
+<option value="vi">🇻🇳 Vietnamese</option>
+<option value="id">🇮🇩 Indonesian</option>
+<option value="ms">🇲🇾 Malay</option>
+<option value="tl">🇵🇭 Filipino</option>
+
+<option value="sw">🇰🇪 Swahili</option>
+<option value="af">🇿🇦 Afrikaans</option>
+<option value="sq">🇦🇱 Albanian</option>
+<option value="hy">🇦🇲 Armenian</option>
+<option value="az">🇦🇿 Azerbaijani</option>
+<option value="be">🇧🇾 Belarusian</option>
+<option value="hr">🇭🇷 Croatian</option>
+<option value="et">🇪🇪 Estonian</option>
+<option value="is">🇮🇸 Icelandic</option>
+<option value="lv">🇱🇻 Latvian</option>
+<option value="lt">🇱🇹 Lithuanian</option>
+<option value="sl">🇸🇮 Slovenian</option>
+
+</select>
+
+</div>
+
+</div>
+<!-- Translate Button -->
+
+<div class="translateSection" data-aos="zoom-in">
+
+<button id="translateBtn">
+
+<i class="fa-solid fa-language"></i>
+
+<span>Translate Now</span>
+
+</button>
+
+<p>
+
+or press
+
+<b>Ctrl + Enter</b>
+
+</p>
+
+</div>
+
+<!-- Loader -->
+
+<div class="loaderContainer">
+
+<div id="loader"></div>
+
+<p id="loadingText">
+
+Translating...
+
+</p>
+
+</div>
+
+<!-- Output Card -->
+
+<div class="card outputCard" data-aos="fade-up">
+
+<div class="cardHeader">
+
+<h3>
+
+<i class="fa-solid fa-globe"></i>
+
+Translated Text
+
+</h3>
+
+<div class="outputActions">
+
+<button id="copyBtn" title="Copy">
+
+<i class="fa-regular fa-copy"></i>
+
+</button>
+
+<button id="speakBtn" title="Speak">
+
+<i class="fa-solid fa-volume-high"></i>
+
+</button>
+
+<button id="downloadBtn" title="Download">
+
+<i class="fa-solid fa-download"></i>
+
+</button>
+
+<button id="favoriteOutput" title="Favourite">
+
+<i class="fa-solid fa-heart"></i>
+
+</button>
+
+</div>
+
+</div>
+
+<textarea
+
+id="outputText"
+
+readonly
+
+placeholder="Your translated text will appear here..."
+
+></textarea>
+
+</div>
+
+<!-- Translation Stats -->
+
+<div class="stats" data-aos="fade-up">
+
+<div class="statBox">
+
+<h2 id="totalTranslations">
+
+0
+
+</h2>
+
+<p>
+
+Translations
+
+</p>
+
+</div>
+
+<div class="statBox">
+
+<h2 id="todayCount">
+
+0
+
+</h2>
+
+<p>
+
+Today's Count
+
+</p>
+
+</div>
+
+<div class="statBox">
+
+<h2 id="favoriteCount">
+
+0
+
+</h2>
+
+<p>
+
+Favourites
+
+</p>
+
+</div>
+
+</div>
+
+<!-- Quick Action Buttons -->
+
+<div class="quickActions">
+
+<button id="clearBtn">
+
+<i class="fa-solid fa-trash"></i>
+
+Clear
+
+</button>
+
+<button id="shareBtn">
+
+<i class="fa-solid fa-share-nodes"></i>
+
+Share
+
+</button>
+
+<button id="pdfBtn">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Save PDF
+
+</button>
+
+<button id="txtBtn">
+
+<i class="fa-solid fa-file-arrow-down"></i>
+
+Save TXT
+
+</button>
+
+</div>
+
+<!-- Recent History -->
+
+<div class="historyCard" data-aos="fade-up">
+
+<div class="historyHeader">
+
+<h3>
+
+<i class="fa-solid fa-clock-rotate-left"></i>
+
+Recent Translations
+
+</h3>
+
+<button id="clearHistory">
+
+Clear History
+
+</button>
+
+</div>
+
+<div id="historyList">
+
+<p class="emptyHistory">
+
+No translations yet.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- Toast Notification -->
+
+<div id="toast">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<span id="toastText">
+
+Copied Successfully
+
+</span>
+
+</div>
+
+<!-- AI Assistant Floating Button -->
+
+<button id="aiAssistant">
+
+<i class="fa-solid fa-robot"></i>
+
+</button>
+<!-- ========================= -->
+<!-- AI Assistant Popup -->
+<!-- ========================= -->
+
+<div class="assistantPanel" id="assistantPanel">
+
+<div class="assistantHeader">
+
+<h3>
+
+🤖 AI Assistant
+
+</h3>
+
+<button id="closeAssistant">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+</div>
+
+<div class="assistantBody">
+
+<div class="assistantMessage">
+
+👋 Welcome to AI Translator Pro!
+
+</div>
+
+<div class="assistantMessage">
+
+💡 Tip: Press <b>Ctrl + Enter</b> to translate quickly.
+
+</div>
+
+<div class="assistantMessage">
+
+🎤 Use the microphone to translate by voice.
+
+</div>
+
+<div class="assistantMessage">
+
+🌙 Enable Dark Mode for a premium experience.
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- Favourite Panel -->
+<!-- ========================= -->
+
+<div class="favoritePanel">
+
+<div class="favoriteHeader">
+
+<h3>
+
+⭐ Favourite Translations
+
+</h3>
+
+<button id="clearFavorites">
+
+Clear
+
+</button>
+
+</div>
+
+<div id="favoriteList">
+
+<p class="emptyFavorite">
+
+No favourite translations.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- Settings -->
+<!-- ========================= -->
+
+<div class="settingsCard">
+
+<h3>
+
+⚙ Settings
+
+</h3>
+
+<div class="settingItem">
+
+<label>
+
+Auto Save History
+
+</label>
+
+<input type="checkbox" checked id="autoSave">
+
+</div>
+
+<div class="settingItem">
+
+<label>
+
+Enable Voice
+
+</label>
+
+<input type="checkbox" checked id="voiceSetting">
+
+</div>
+
+<div class="settingItem">
+
+<label>
+
+Typing Animation
+
+</label>
+
+<input type="checkbox" checked id="typingAnimation">
+
+</div>
+
+<div class="settingItem">
+
+<label>
+
+Dark Mode
+
+</label>
+
+<input type="checkbox" id="darkSetting">
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- About -->
+<!-- ========================= -->
+
+<section class="aboutProject">
+
+<h2>
+
+🚀 About AI Translator Pro
+
+</h2>
+
+<p>
+
+AI Translator Pro is a modern Artificial Intelligence based language translation application designed using HTML, CSS and JavaScript.
+
+</p>
+
+<div class="featureGrid">
+
+<div class="featureCard">
+
+<i class="fa-solid fa-language"></i>
+
+<h4>
+
+50+ Languages
+
+</h4>
+
+</div>
+
+<div class="featureCard">
+
+<i class="fa-solid fa-microphone"></i>
+
+<h4>
+
+Voice Input
+
+</h4>
+
+</div>
+
+<div class="featureCard">
+
+<i class="fa-solid fa-volume-high"></i>
+
+<h4>
+
+Text To Speech
+
+</h4>
+
+</div>
+
+<div class="featureCard">
+
+<i class="fa-solid fa-heart"></i>
+
+<h4>
+
+Favourite
+
+</h4>
+
+</div>
+
+<div class="featureCard">
+
+<i class="fa-solid fa-file-arrow-down"></i>
+
+<h4>
+
+Download
+
+</h4>
+
+</div>
+
+<div class="featureCard">
+
+<i class="fa-solid fa-clock-rotate-left"></i>
+
+<h4>
+
+History
+
+</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Footer -->
+<!-- ========================= -->
+
+<footer>
+
+<div class="footerLogo">
+
+🤖 AI Translator Pro
+
+</div>
+
+<p>
+
+Designed & Developed using Artificial Intelligence
+
+</p>
+
+<p>
+
+HTML • CSS • JavaScript • Translation API
+
+</p>
+
+<div class="socialIcons">
+
+<i class="fa-brands fa-github"></i>
+
+<i class="fa-brands fa-linkedin"></i>
+
+<i class="fa-brands fa-instagram"></i>
+
+<i class="fa-brands fa-x-twitter"></i>
+
+</div>
+
+</footer>
+
+<!-- AOS Script -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+duration:1000,
+once:true
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
